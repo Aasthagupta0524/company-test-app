@@ -1,0 +1,41 @@
+/* src/components/Navbar.css */
+
+.navbar {
+  display: flex;
+  justify-content: space-between; /* Puts logo on left, links on right */
+  align-items: center;
+  background-color: #ffffff;
+  padding: 15px 40px; /* 15px top/bottom, 40px left/right */
+  border-bottom: 1px solid #eeeeee;
+  
+  /* These lines make the navbar "sticky" to the top! */
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  width: 100%;
+}
+
+.navbar-logo a {
+  font-size: 1.5rem; /* 24px */
+  font-weight: bold;
+  color: #333;
+  text-decoration: none;
+}
+
+.navbar-links {
+  list-style: none; /* Removes bullet points */
+  display: flex;
+  gap: 30px; /* Space between each link */
+}
+
+.navbar-links a {
+  text-decoration: none;
+  color: #555555;
+  font-weight: 600;
+  font-size: 1rem; /* 16px */
+  transition: color 0.3s ease;
+}
+
+.navbar-links a:hover {
+  color: #e8491d; /* This is the orange color from your contact form */
+}

@@ -1,0 +1,35 @@
+/* src/App.css */
+
+/* Basic Reset */
+* Add this to src/App.css */
+
+html {
+  scroll-behavior: smooth;
+}
+
+/* --- The rest of your App.css file --- */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+/* ...etc... */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica,
+    Arial, sans-serif;
+  line-height: 1.6;
+  background-color: #fff;
+}
+
+.App {
+  /* This stacks all components vertically */
+  display: flex;
+  flex-direction: column;
+}
